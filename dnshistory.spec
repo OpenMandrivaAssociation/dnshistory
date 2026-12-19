@@ -1,7 +1,7 @@
 Summary:	Processes various log file formats doing dns IP Address lookups
 Name:		dnshistory
 Version:	1.3
-Release:	9
+Release:	10
 License:	GPL
 Group:		File tools
 URL:		https://www.stedee.id.au/dnshistory
